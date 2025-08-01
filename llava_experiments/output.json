@@ -1,0 +1,792 @@
+[
+    {
+        "image_id": "1dl5dly",
+        "text": "the petco nearby is now selling lego",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it implies that Petco, a store known for selling pet supplies, has started selling Lego, which is a toy product. The humor arises from the unexpected combination of a pet store selling a toy product, which is not a typical offering for a pet supply store. The incongruity between the text and the image is what makes the statement sarcastic.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "There is no incongruity between the text and the image. The text is a straightforward statement of personal preference or opinion, which is not inherently sarcastic. It is a subjective statement that could be true for some people, and it is not meant to be ironic or sarcastic. The image itself shows a variety of LEGO sets, which supports the idea that LEGO is a popular and well-regarded toy brand."
+    },
+    {
+        "image_id": "d7sm8r",
+        "text": "she’s looking at him like “god i love this man”",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The description indicates that sarcasm is not immediately apparent from the image alone. The woman's expression seems to convey a sense of deep affection and admiration for the man, rather than a sarcastic tone. Without additional context or a clearer understanding of the woman's tone of voice, it's difficult to definitively determine if her expression is sarcastic or not.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "There is no obvious incongruity between the text and the image. The word \"LOVE\" is clearly spelled out by the balloons, and the context suggests a celebration or event related to love or a romantic occasion. The man's action of fixing a balloon could be seen as a playful or humorous gesture, but it does not inherently convey sarcasm."
+    },
+    {
+        "image_id": "83fa7h",
+        "text": "shiiiiit, as a straight man? after hearing that i have to say i'm digging the skeleton now too.\n\ndoes he have a brother?",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it is a play on words, suggesting that the speaker is being forced to express an interest in the skeleton, which is an unexpected and absurd situation. The phrase \"does he have a brother?\" is a common way to express interest in someone else's significant other, but in this context, it is used sarcastically to imply that the speaker is being forced to express interest in the skeleton, which is not a real person and therefore has no brother. The juxtaposition of the modern text with the classical artwork creates a humorous contrast, which is often used in sarcastic contexts. The overall tone of the image and text pair is sarcastic, as it plays on the incongruity of the modern text with the classical artwork to create a humorous effect.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The humor in this pairing is sarcastic. The text is suggesting that the reason someone might choose a partner over another is due to a practical and materialistic factor, which is the mortgage being paid off. This is ironic because it implies that the value of a person is reduced to their financial status, which is a common trope in satire and irony. The classical artwork, which is often associated with themes of love and beauty, is juxtaposed with this cynical commentary, creating a humorous contrast."
+    },
+    {
+        "image_id": "1b1aqn9",
+        "text": "it's not funny",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text \"Dude, I've been married for years. Go and get your head checked.\" is a sarcastic response to the traditional marriage proposal, as it implies that the person being proposed to is already married, which is a humorous contradiction to the proposal. The humor is derived from the absurdity of the situation and the unexpected twist on a traditional marriage proposal.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The pairing combines a serious historical event (marriage proposal in a historical painting) with a modern, lighthearted and sarcastic attitude towards marriage, creating a humorous contrast through anachronistic text."
+    },
+    {
+        "image_id": "jz0vx1",
+        "text": "one time the nurse was reviewing my medical history before the doc came in and he goes, “and i see that you are not a smoker but you are a midnight toker.” i thought that was just the greatest.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The image and text pair depicts a humorous situation where a doctor is asking a patient if they smoke, and the patient responds with a sarcastic remark about being a \"midnight toker.\" The incongruity lies in the juxtaposition of the serious nature of a medical history review with the casual and humorous nature of the patient's response. The humor comes from the unexpected and absurd nature of the patient's response, which is not something one would expect to hear in a medical context. The pair is sarcastic because it uses the formality of a medical setting to create a humorous contrast with the patient's light-hearted and sarcastic response.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The comic strip is sarcastic because it plays on the literal interpretation of the question \"Do you smoke?\" and the unexpected response \"Definitely smokes weed,\", implying the first character is asking about marijuana use rather than tobacco use. The incongruity lies in the literal interpretation of the question in the second and third panels, which is not what the first character intended."
+    },
+    {
+        "image_id": "1dlwgyg",
+        "text": "a truck in a truck on a truck",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text \"a truck in a truck on a truck\" is a literal description of the scene, but it is not a typical or common occurrence. The incongruity lies in the fact that it is unusual to see a truck placed on top of another truck, especially when the trucks are not designed to carry such loads. This setup is not only unconventional but also potentially dangerous due to the risk of the trucks becoming unstable and causing an accident. If the text was meant to be humorous or ironic, given the absurdity of the situation, it could be considered sarcastic.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The caption is sarcastic because it humorously suggests that the truck carrying the pickup truck is a tow truck, which is an incorrect and absurd interpretation of the image. The caption is playing on the expectation that a tow truck would be used to tow a vehicle, but instead, it is being used to transport a vehicle. This creates a humorous contrast between the expected use of a tow truck and the actual use of the truck in the image."
+    },
+    {
+        "image_id": "wzn4c",
+        "text": "ive seen this post more than ive seen my own dick. and i fap all the time",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The humor is derived from the nerd's unexpected and absurd response to the teacher's comment, which is a common form of sarcastic humor. The use of expletives and the casual, informal language also contribute to the sarcastic tone.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The incongruity lies in the mismatch between the teacher's concern and the student's flippant response. The student's response is sarcastic because it is a form of irony, where the intended meaning is the opposite of the literal meaning. The student is implying that the teacher's concern is not a big deal, which is the opposite of what the teacher is likely intending to convey. The use of the term \"Dumb Bitch\" is also a form of insult, which is a common element in sarcastic exchanges. The overall tone of the conversation is not serious, which is why the student's response is perceived as sarcastic."
+    },
+    {
+        "image_id": "1c4k0kq",
+        "text": "i guess you guys aren't ready for that yet. but your kids are gonna love it.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The incongruity lies in the juxtaposition of the solemn and tragic subject matter of the painting with the light-hearted and flippant tone of the text. The painting is a representation of a significant religious event, while the text is a casual, almost dismissive remark about the event. This contrast creates a humorous effect, which is the essence of sarcasm. The text is sarcastic because it uses the serious subject matter of the painting to create a humorous effect by suggesting a lack of readiness for the event, which is a common trope in comedic situations. The humor arises from the incongruity between the gravity of the painting's subject and the flippant nature of the comment.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The text is sarcastic because it uses the serious and solemn event of the crucifixion as a backdrop for a trivial and inconsequential promise to return in time for Easter, which is a holiday celebrating the resurrection of Jesus Christ. The humor arises from the absurdity of using a serious religious event as a reference point for a trivial promise."
+    },
+    {
+        "image_id": "vug5dx",
+        "text": "the way you can see the truck through these pipes",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text is not sarcastic because it is not intended to be ironic or to mock the situation. It is simply a clever observation about the visual effect created by the arrangement of the pipes. The text is meant to be humorous and to point out the interesting visual phenomenon that occurs when the pipes are stacked in this manner.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The image shows a truck carrying a load of pipes, and the text accompanying it reads, \"This is a picture of a truck carrying pipes.\" There is no incongruity between the image and the text, as they both accurately describe the same scene. The text does not contain any sarcasm, as it is a straightforward description of the image. The image itself is a straightforward photograph of a truck carrying pipes, and there is no additional context or implied meaning that would suggest sarcasm."
+    },
+    {
+        "image_id": "114vkan",
+        "text": "that’s when you employ scare tactics to get your way because it’s the american way.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The pairing is sarcastic in nature, as it plays on the contrast between the seriousness of the religious artwork and the triviality of the modern slang expression.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The text overlay juxtaposes a religious or historical painting with a modern, sarcastic commentary on the challenges of influencer culture, creating humor from the contrast between the solemn artwork and the trivial concerns of merchandise sales."
+    },
+    {
+        "image_id": "1jpka1",
+        "text": "no, that's enough of these at&t commercials...",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it mocks the viewer's perception of the image, suggesting they associate it with AT&T commercials, even though the image itself doesn't depict an AT&T commercial or any commercial activity.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The text is incongruous with the image because it suggests a context that is not present in the image. The man in the image is not interacting with the children in a way that would suggest he is a pedophile. He is dressed in formal attire, which is not typical for someone who would engage in such behavior. The children are in a classroom setting, which is a place where adults interact with children in a professional capacity."
+    },
+    {
+        "image_id": "lg0gq0",
+        "text": "this 1925 invitation to watch the solar eclipse with special spectacles included",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The card is sarcastic in nature because it humorously suggests that the eclipse will be the first time since 1806 that Boston has experienced such an event, implying that the city is not prone to eclipses. The phrase \"Even when darkest remember we are Boston's best\" is a playful jab at the city's reputation, suggesting that even during an eclipse, Boston is still the best. The card is not meant to be taken literally; it is a piece of historical ephemera designed to entertain and amuse.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The text is sarcastic because it humorously suggests that the eclipse of the sun is something that can be predicted and controlled like a weather event, and it uses the commercial aspect of the event to promote the stationery business. The card is not just an invitation but also a form of advertisement, and the sarcastic tone is likely intended to be amusing and memorable."
+    },
+    {
+        "image_id": "1au8awn",
+        "text": "the inside of a slap wrist bracet",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text is incongruous with the image because it does not describe anything visible in the image. There is no intended irony or humor in the text that would require a sarcastic interpretation. The incongruity is simply a mistake in the description provided.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The statement is sarcastic because it is a humorous way of acknowledging that the person being measured is not overweight, but rather has a naturally larger body frame. The incongruity lies in the juxtaposition of the measuring tape, which is typically used to measure body size, with the statement that denies the need for such a measurement. The humor arises from the person's self-deprecating way of addressing the situation, suggesting that they are comfortable with their body size and not seeking to change it."
+    },
+    {
+        "image_id": "17rcmik",
+        "text": "source: llustration from walter woodbury’s photographic amusements, 1896",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text describes a ghost named Marvin and his lack of scariness, while the image shows a generic ghost figure, creating an incongruity. The text sets up an expectation that the image will depict Marvin but subverts it, leading to a sarcastic effect.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The incongruity lies in the juxtaposition of the text and the image. The text suggests that Marvin the ghost is not scary, while the image shows the ghost interacting with a physical object, which is unusual for a ghost. This incongruity is intended to be humorous, creating a sarcastic effect by subverting expectations."
+    },
+    {
+        "image_id": "1ja0vs",
+        "text": "so, just a screencap of a pretty average sit-com moment is the bar now?",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The image is sarcastic because it uses the text to create a humorous contrast between the characters' relationships and Sheldon's work, but the visual content of the panels does not support the idea of hostility or theoretical sex lives. The text seems to be a humorous commentary on the characters' relationships, suggesting a lack of intimacy or emotional connection while the visual content shows the characters in various casual and friendly interactions, which do not necessarily support the idea of hostility or theoretical sex lives.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The dialogue involves a character making a self-deprecating joke about their own behavior and the subsequent exchange between the characters continues the comedic tone, indicating sarcasm."
+    },
+    {
+        "image_id": "1b221jk",
+        "text": "i wasn't getting laid anyways so free alcohol is nice",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text uses humor and incongruity to suggest that a monk's decision to join the order was motivated by the prospect of free alcohol, contrasting with the expected spiritual reasons and monastic vows of abstinence.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The incongruity lies in juxtaposing the monastic setting with the expectation of free alcohol. Monks are typically associated with celibacy, asceticism, and a life of simplicity and devotion, which contrasts with the indulgence of alcohol. The humor is sarcastic because it plays on the stereotype that monks are expected to be abstemious, with the text suggesting they join for the opposite reason: to indulge in alcohol. This is an ironic twist on the traditional view of monasticism."
+    },
+    {
+        "image_id": "17sh1hq",
+        "text": "i just saw a line of like 30 satellites in the sky..",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text does not convey a tone of sarcasm. It is a straightforward statement of observation. The use of the word \"like\" in the text could be interpreted as a casual or informal way of speaking, but it does not inherently convey sarcasm. Therefore, the pair is not sarcastic.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "There is no incongruity between the image and the text. The text accurately describes the image, which shows a dark sky with stars. The image does not contain any visible clouds or other objects that would contradict the statement. Therefore, the pair is not sarcastic. The text and image are consistent and accurately describe the scene."
+    },
+    {
+        "image_id": "176fueh",
+        "text": "more like inigo montoya",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text juxtaposes a serious religious painting with a humorous reference to Inigo Montoya, a character known for his pedantic interpretation of words, to suggest that the viewer might be misunderstanding the scene's intended significance.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The incongruity lies in the juxtaposition of a religious figure with a secular concept, specifically a romantic encounter with Bob Ross. This pairing is sarcastic because it contrasts the sacred nature of the image with the profane and humorous suggestion, creating an unexpected and absurd combination."
+    },
+    {
+        "image_id": "141b8cx",
+        "text": "the sick woman ii - jan steen (1670)",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The pairing is sarcastic because it uses the contrast between the painting's subject and the caption's content to create a humorous effect. The humor is derived from the absurdity of the situation and the literal interpretation of the needle, which is not relevant to the painting's content.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The image and text pair is sarcastic because it creates an incongruity between the historical context of the painting and the modern-day slang, which is meant to be humorous. The text is a modern-day joke about the size of a needle, and the phrase 'REAL GOOD' is used sarcastically."
+    },
+    {
+        "image_id": "1xariq",
+        "text": "my girlfriend opened the cabinet door and the apple fell out perfectly garnishing itself on my beer glass.",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text describes an event that is not depicted in the image. The image does not show the cabinet door being opened, nor does it show the apple falling from the cabinet door. The text is simply describing an event that is not visually represented in the image.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The pairing of the apple and the beer in this image is sarcastic because it plays on the unexpected combination of items. The apple is balanced on the rim of the beer glass, which is a playful and whimsical action that contrasts with the serious nature of beer production. The juxtaposition of the apple and the beer is meant to be humorous and is not a practical or serious combination."
+    },
+    {
+        "image_id": "11a6594",
+        "text": "1. they didn't die young\n2. they didn't die middle aged\n3. they didn't die at the average age.",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text presents a list of logical reasons for someone living to an old age without any incongruity or obvious sarcasm. It's factual and informative.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The description provides a factual account of a news article, including its headline, subheading, and title. There is no indication of irony, mockery, or any other form of sarcasm. The text simply conveys information about the article's content."
+    },
+    {
+        "image_id": "136r6j3",
+        "text": "oh shit! i need to go to more yard sales",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text accompanying the images is a humorous commentary on the process of opening the package, with the final line reading \"An N64! I forgot to check the most important thing!\" The overall tone of the text is sarcastic, as it plays on the disappointment of not finding the expected item in the package, while the images show a progressive unpacking process that leads to the discovery of the Wii console. The humor is derived from the juxtaposition of the expectation and the actual outcome.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The text is sarcastic and exaggerated, suggesting a comedic tone. Each panel presents an incongruity between the text and the image, contributing to the overall sarcastic effect."
+    },
+    {
+        "image_id": "wrmoih",
+        "text": "the worst is when you finally find it but the conversation has moved on.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The humor in this pairing is sarcastic because it juxtaposes the seriousness of the library setting with the triviality of searching for a meme. The man's posture and the open book suggest a sense of triumph or discovery, which is ironic because the situation described in the text is one of frustration and time-consuming effort. The incongruity between the image and the text is what makes the pairing sarcastic.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The meme is not sarcastic because it is not intended to be taken literally; it is a play on the relatable experience of searching for the right meme in a large collection. The text above the image is not sarcastic either, as it is simply stating a relatable situation in a humorous way."
+    },
+    {
+        "image_id": "175t3sk",
+        "text": "how is this a rare insult",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The incongruity lies in the contrast between the formal address \"Ladies and gentlemen\" and the casual, informal nature of the content being referred to. The reference to a sports team's fanbase suggests a casual audience, which contrasts with the formal address. This contrast could be seen as sarcastic, as it plays with the expectations of a formal address in a casual context.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The text is a playful and enthusiastic call to action, suggesting a moment of unity and celebration among fans of a particular sports team or event. The image, however, is a still from an animated show or film, which is unrelated to the context of the text. This incongruity is likely intended to be humorous or sarcastic, as it creates a contrast between the text's excitement and the image's unrelated content."
+    },
+    {
+        "image_id": "1dm49so",
+        "text": "head-shaped stains on the wall from freshmen falling asleep - the citadel, south carolina",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text is intended to be humorous, but without knowing the tone of the speaker or the context in which the text was used, it's not possible to definitively say whether it's sarcastic or not. The text is clearly meant to be a joke, but whether it's intended to be sarcastic or not depends on the intent of the speaker or writer.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "There is no incongruity between the text and the image. The text accurately describes the scene depicted in the image. The text is not sarcastic because it is a straightforward statement that matches the visual content. The image does not contain any elements that would suggest a hidden meaning or irony, which is a characteristic of sarcastic statements. Therefore, the pair is not sarcastic. It is a straightforward and accurate description of the classroom setting."
+    },
+    {
+        "image_id": "hp7i7g",
+        "text": "not really",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The conversation appears to be light-hearted and humorous, with the person who made the mistake being the butt of the joke. The use of \"not really\" could suggest that the person making the correction is acknowledging the playful nature of the exchange and not taking the mistake too seriously.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The incongruity lies in the contrast between the vulgar and private nature of the second message and the innocuous and common nature of the spelling correction in the third message. The sarcastic nature of the pair is not definitively clear from the text alone."
+    },
+    {
+        "image_id": "zhe5ft",
+        "text": "he's right. i'm there a lot because i do my grocery shopping at my local gas station.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The pair is sarcastic because it juxtaposes an exaggerated compliment with a sarcastic commentary on the prevalence of the man's appearance in a common setting.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The incongruity between the first caption's admiration and the second caption's sarcastic comment about the prevalence of people who look like the person at a gas station indicates sarcasm."
+    },
+    {
+        "image_id": "14hm9ms",
+        "text": "a lot of people aren't aware that there is an international father's day, you know.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The juxtaposition of the text about Father's Day and the image of a man with the caption \"do you know him\" creates a sarcastic tone. It implies the man is as significant as an international event, which is an exaggeration and a play on being \"known\" humorously. The tweet's indirect relation to the image and the absurd comparison contribute to the sarcastic nature of the post.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The text suggests a question about the man's identity, which is a serious matter. However, the image shows a man in a light-hearted pose, wearing a traditional keffiyeh, which is often associated with a certain cultural or political symbolism. The image of the man, combined with the hashtag, creates a contrast that could be interpreted as sarcastic."
+    },
+    {
+        "image_id": "1drnxeg",
+        "text": "imagine getting roasted by a body of water.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The humor arises from the unexpected shift from the serious topic of abortion to the scientific fact that water is not wet, implying a flaw in the first speaker's reasoning. The user \"Lake Superior\" sarcastically uses this scientific point to undermine the first speaker's argument, creating a humorous juxtaposition.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The first account's statement is a straightforward factual statement about the properties of water and a statement about abortion. It is not inherently sarcastic, as it is a straightforward factual statement."
+    },
+    {
+        "image_id": "1dms5cm",
+        "text": "she also pays for the cigarettes.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The comment is sarcastic because it is making a humorous and exaggerated assumption about the type of person who would listen to a certain kind of music, based on a stereotype. The humor comes from the absurdity of the stereotype and the implication that the person making the comment is being ironic or facetious about their own lack of knowledge about the music. The incongruity lies in the fact that the comment is making a sweeping generalization about a group of people based on a single stereotype, which is a common tactic in satire and humor. The comment is not meant to be taken literally but is rather a form of social commentary or a joke.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The first text is sarcastic because it is making a humorous and exaggerated assumption about the type of person who would listen to a certain kind of music, based on a stereotype."
+    },
+    {
+        "image_id": "1dlqpd0",
+        "text": "storefront frosted glass made \"blurred shots\" blurred",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The description indicates uncertainty about whether the phrase 'storefront frosted glass made 'blurred shots' blurred' is sarcastic, noting that without additional context, it's difficult to determine the intended tone and that it could be a literal statement.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The advertisement uses the nonsensical phrase 'Blued turned clear shots' instead of 'Blurred turned clear shots.' The incongruity created by the incorrect word choice suggests a humorous or sarcastic intent, rather than a serious attempt to convey the product's features."
+    },
+    {
+        "image_id": "uwmolw",
+        "text": "i believe earth is a penal colony for immortal beings. if you're here, you fucked up.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it humorously suggests that the person is confused about their current situation, which aligns with the second stage listed in the text. The overall tone of the image and text is sarcastic, as it plays on the unexpected and literal interpretation of the stages of life.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The humor in this pairing is sarcastic. The text is using the image to create a metaphorical representation of the stages of life, which is a common trope in art and literature to convey a deeper meaning or message. The image of the person walking towards the tunnel or opening could represent the journey of life, with the confusion of the middle stage being a humorous way to describe the challenges and uncertainties that people often face in their lives. The final stage of death is a common end point for life, but the humor lies in the exaggerated and literal interpretation of the stages of life as depicted in the image."
+    },
+    {
+        "image_id": "1d5fcnh",
+        "text": "this is about as rare as fishing up a magikarp with an old rod",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The first text sarcastically suggests that getting 0 points is a rare achievement, which is ironic because it's typically considered a negative outcome in games or competitive activities. The second text is sarcastically agreeing with the first statement, but in a way that contradicts the implied rarity, by stating that getting 0 points is actually common.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The first message is sarcastic, suggesting that the person is being overly critical or dismissive of the other person's achievement, which is typically not a behavior one would expect in a social interaction."
+    },
+    {
+        "image_id": "gfn1q5",
+        "text": "one of our glasses broke in the shape of an upvote",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The phrase \"one of our glasses broke in the shape of an upvote\" is a literal description of the image, and there is no incongruity between the text and the image. It is a straightforward statement about an unfortunate event. The humor, if any, would be in the coincidence of the glass breaking in the shape of an upvote, which is a symbol often used in a positive context. Without additional context, it is not possible to definitively determine if the statement is intended to be sarcastic or not.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "There is no incongruity between the image and the text. The text accurately describes the object in the image, which is a glass. The text does not contain any elements that suggest irony or a hidden meaning. It is a straightforward description of the object in the image."
+    },
+    {
+        "image_id": "9r1882",
+        "text": "my monopoly board was printed with a filename on it",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The image shows a Monopoly board with a filename printed on it, which is incongruous since a Monopoly board is a physical game and not a digital file. The humor comes from treating the board as if it were a digital file, playing on the misunderstanding of digital files and physical objects.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "There is no obvious incongruity between the text and the image. The text refers to a location, \"MARBORUGH STREET,\" which is a typical name for a street. The image of the suitcase is a common symbol for travel or moving, which might be related to the \"COMMUNITY CHEST\" label, suggesting that the sign could be related to a community initiative or project that involves travel or relocation. The file number \"C10091020 17 G MN_FAR.p1.pdf\" is a standard format for a document or file, and the \"M180\" label could be a reference number for the specific item or project within the community chest. Therefore, based on the given text and image pair, there is no apparent incongruity, and the pair does not appear to be sarcastic. The sign seems to be straightforward and informative, likely related to a community initiative or project."
+    },
+    {
+        "image_id": "jyb6f0",
+        "text": "i like it better, scary shit",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text uses an exaggerated reaction ('scary shit') to describe a pie designed to look like an octopus. This incongruity between the pie's appearance and the strong reaction, combined with the humorous intent, indicates sarcasm.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The description explains that the humor comes from a visual pun, relying on the double meaning of the word \"piece\" in \"PIECE OF PIE\". It clarifies that this is a light-hearted play on words rather than sarcasm, which involves mockery or irony."
+    },
+    {
+        "image_id": "al8n96",
+        "text": "this is a wet floor sign that's not shaped like a banana.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The description humorously points out the incongruity between the expectation of a banana-shaped sign for a wet floor and the actual sign being a standard yellow caution sign with a wet floor symbol. The humor arises from the absurdity of expecting a sign to be shaped like a banana, which is an unconventional and whimsical expectation for a safety sign.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "There is no incongruity in the text and image pair. The sign is clearly indicating a hazard, and the wet floor is consistent with the caution. The sign is not sarcastic because it is providing a genuine warning about a potential hazard. The sign is meant to be taken seriously, as it is designed to prevent accidents due to the slippery surface."
+    },
+    {
+        "image_id": "iinev5",
+        "text": "hes playing the gsus chord",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The incongruity lies in the juxtaposition of religious symbolism with a modern, secular activity. The humor is sarcastic because it uses religious symbols and language to describe a mundane, everyday activity. The image and text together create a humorous contrast between the sacred and the profane, using religious language and imagery to describe a secular activity.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The image uses religious iconography in a humorous and irreverent way, suggesting a modern, secular activity for Jesus, which contrasts with traditional religious depictions."
+    },
+    {
+        "image_id": "v88wfl",
+        "text": "lol",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it humorously exaggerates the situation. Michael is sarcastically suggesting that he can learn to play Beethoven's 5th Symphony in a very short amount of time, despite having never attended piano lessons before. The mention of \"MMBop\" by Hanson is a playful reference to a song that is not typically associated with classical piano music. The offer to teach the reader about helicopters is also a humorous way of saying that he is willing to trade his piano lessons for something else, which is not a typical exchange for piano lessons. The overall tone of the text is light-hearted and sarcastic.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The text presents a humorous and exaggerated situation, where someone claims to be a fast learner despite not attending piano lessons for fifteen years and now expecting to learn Beethoven's 5th Symphony in a matter of hours. The mention of \"MMBop\" by Hanson and the offer to teach about helicopters further contribute to the sarcastic and tongue-in-cheek tone."
+    },
+    {
+        "image_id": "1cldi56",
+        "text": "the reverse thats a reverse werewolf.\n\nit turns human at the full moon",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text employs sarcasm by humorously suggesting grooming tools ('Gillette' and 'John Deere') for the 'reverse werewolf's' face and legs in an exaggerated manner, highlighting the incongruity of the situation.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The post is sarcastic because it creates a humorous discrepancy between the text, which refers to hairy legs, and the image, which shows socks. This unexpected twist suggests the person is making a joke about the incongruity."
+    },
+    {
+        "image_id": "j2jsv1",
+        "text": "huh, never knew trojan made viagra",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The image provided is a blank black square, which does not contain any content that would be relevant to the text. The text is a statement that implies a surprising or ironic connection between two unrelated things, which is a characteristic of sarcasm. However, without an image to provide context or a punchline, the statement is incomplete and does not function as a typical sarcastic comment. Therefore, the pair is not sarcastic because the image is not present to provide the necessary context or punchline that would complete the joke. The statement is left hanging without the intended impact of a sarcastic remark.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The message stating that the image does not exist is not inherently sarcastic. The incongruity between the message and the visible image can be interpreted as irony or humor, but not necessarily sarcasm. Sarcasm usually involves the use of irony to mock or convey contempt, which is not the primary intent here."
+    },
+    {
+        "image_id": "92tw8e",
+        "text": "lol  @ facing the ocean pretending to be all deep in thought n shit",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text \"lol @ facing the ocean pretending to be all deep in thought n shit\" is a humorous commentary on the situation. The use of \"lol\" suggests a light-hearted tone, and the phrase \"pretending to be all deep in thought n shit\" is a sarcastic way of saying that the person is not actually deep in thought but is posing that way for the photograph. The incongruity lies in the contrast between the serious pose of the person being photographed and the light-hearted, sarcastic tone of the text.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "There is no incongruity between the text and the image. The text accurately describes the scene: a man is taking a picture of a woman sitting on the beach. The image supports this description. The text is not sarcastic because it is a straightforward description of what is happening in the image. The image itself does not contain any elements that would suggest sarcasm."
+    },
+    {
+        "image_id": "1dmq4k4",
+        "text": "a very green saddle for an elephant",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The description uses humor and incongruity to describe the bamboo stalks as a \"very green saddle for an elephant,\" highlighting the unexpected and impractical nature of using bamboo as a saddle, which is a sarcastic observation.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "The image itself depicts a common scene and does not inherently convey sarcasm. The text introduces ambiguity and suggests a possible sarcastic interpretation only if the context is not clear. Therefore, without further context, the pair is not sarcastic."
+    },
+    {
+        "image_id": "1647zpl",
+        "text": "\"now who's the quack, doc?\"",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The humor in this pairing is sarcastic because it is a play on words that is only funny if the viewer understands the double meaning of \"quack.\" The therapist is suggesting that the patient is the one who is \"quack\" (crazy), but the patient is responding with a literal interpretation of the word, not realizing the therapist's intended insult.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "1",
+        "llava-image-reasoning": "The therapist's response is incongruous and absurd, with the therapist suggesting the patient should have gotten something from the park and then implying they are about to reveal a duck, which is a playful and sarcastic gesture."
+    },
+    {
+        "image_id": "1647zpl",
+        "text": "\"now who's the quack, doc?\"",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The humor in this pairing is sarcastic because it is a play on words that is only funny if the viewer understands the double meaning of \"quack.\" The therapist is suggesting that the patient is the one who is \"quack\" (crazy), but the patient is responding with a literal interpretation of the word, not realizing the therapist's intended insult. The patient's response, \"Me *opens coat* this duck,\" is a literal interpretation of the word \"quack\" as a sound a duck makes, which is not the intended meaning in the context of the therapist's statement.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "96yv33",
+        "text": "the way this burger pillow case is folded looks like bowser",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text \"the way this burger pillow case is folded looks like bowser\" is a sarcastic comment because it involves an unexpected comparison and a visual pun. The incongruity lies in comparing a soft, flat pillow case to Bowser, a character from the Mario franchise, creating humor through the unexpected association.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "piv6ia",
+        "text": "the question is worded so poorly on the first place.",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text describes a financial situation with multiple transactions, each showing a profit. There's no indication of sarcasm in the way the information is presented; it simply outlines the details of the investments and returns.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "143nf02",
+        "text": "the mother's disappointment in the child is the child's disappointment in the mother",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The pair is sarcastic because it presents an incongruous and ironic twist on the parent-child relationship, using the image to contrast the seriousness of the artwork with the lightheartedness of the text.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "brp7og",
+        "text": "this stick i found looks like a burning torch, flame included!",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text accompanying the image is sarcastic because it humorously exaggerates the stick's resemblance to a burning torch, suggesting that it has a flame included. This is an absurd and hyperbolic statement, as a stick would not naturally have a flame, and the person is likely using the stick as a prop for a joke or a playful exaggeration.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "jnw1bd",
+        "text": "\"that just means he likes you\"",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text \"that just means he likes you\" is a modern, sarcastic take on the situation, suggesting that the knight's predicament is a sign of affection from the dragon. The incongruity lies in the juxtaposition of a medieval, serious, and potentially dangerous situation with a modern, light-hearted, and ironic statement.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "114623g",
+        "text": "jesus knew how to throw hands when he had to. legend.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it uses the term \"bitch\" in a way that is not historically accurate or respectful to the subject matter of the painting. The term \"bitch\" is a modern slang term that is often used to describe a woman in a negative or disrespectful way. In the context of the painting, which is likely to be a religious or historical scene, the term is anachronistic and inappropriate.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "13o3xzj",
+        "text": "my friends cat got shaved at the vet and now she looks like a game of exquisite corpse",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The image does not actually depict the cat in a way that would be humorous or ironic due to the exaggerated description. The text is using a playful and imaginative comparison, but the image itself is straightforward and does not contradict the text.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "11b5qnf",
+        "text": "not if that's gonna be your attitude.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The incongruity in this pair lies in the mismatch between the headline, which is a serious and scientific announcement, and the comment, which is a sarcastic and dismissive response. The comment implies that the discovery of a new core at the center of the Earth is not significant enough to change our lives significantly, which is a humorous understatement given the potential implications of such a discovery. The use of the word \"sure\" in the comment is a sarcastic tone, as it is often used to express the opposite of what is actually meant.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1c7342k",
+        "text": "\"fitness burger in your face\"",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text uses the idea of a fitness test in a literal sense, but then subverts it by suggesting a test that is not about physical fitness at all, but rather about eating a large amount of food. The phrase \"fitness burger in your face\" is a play on words that adds to the sarcastic tone by combining the idea of a burger, which is a type of food, with the phrase \"in your face,\" which is a colloquial way of saying that someone is being confronted with something.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "12bv90o",
+        "text": "they stand there looking backwards",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The juxtaposition of historical figures with the modern slang \"You know ... I think I crapped my pants\" creates incongruity. This humorous contrast, where the text is out of place, suggests an ironic or sarcastic intent.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "r0aex0",
+        "text": "you are smiling now, aren't you?",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The image uses a historical context (trebuchets) to make a point about modern technology and how it can be used to justify or excuse certain behaviors, creating a sarcastic comparison.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1doi3wr",
+        "text": "i found pink clovers on my walk today.",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text does not match the image. The text suggests that pink clovers were found, but the image shows green and red clovers, which are not pink. This discrepancy is not sarcastic, as it is simply a mismatch between the text and the image. The text is likely meant to describe the image, but it does not accurately match the content of the image.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "y31czi",
+        "text": "now when he's high on meth and gets pulled over they'll assume that's just what he looks like",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The humor in this pairing is sarcastic because it plays on the stereotype that people who use meth might have a certain appearance, which is not the case for everyone. The text is suggesting that the man's appearance is so unusual that it might be mistaken for someone who is high on meth, which is an exaggeration for comedic effect. The incongruity and the sarcastic tone of the text are what make this pairing humorous.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1caa4n5",
+        "text": "that’s fucked up but so fuckin funny",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is presented in a playful and sarcastic tone, suggesting that the company Windscribe has reached a milestone of being old enough to work in Apple factories, which is an ironic statement because Apple is known for its strict labor policies and ethical manufacturing practices. The comment \"that's fucked up but so fuckin funny\" reinforces this sarcastic tone by acknowledging the absurdity of the situation and finding it amusing.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "dtyweq",
+        "text": "i like how that comment is hearted.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The humor in this pairing is sarcastic. The person's attire is being humorously contrasted with the idea of singing on the subway, which is an unexpected and absurd scenario.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "12skl5y",
+        "text": "i like growers better than showers, it’s actually fun to coax it out. just don’t startle it.",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text is not inherently sarcastic, but it could be interpreted as such due to the contrast between the gardening topic and the unrelated image. It's a humorous way of saying that one enjoys the process of nurturing plants from seedlings to fully grown plants.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "idfsvl",
+        "text": "yes. yes i did.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The response \"yes. yes i did.\" is a nonchalant and casual confirmation of the action, which is not in line with the expected seriousness of the situation, thereby creating sarcasm.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "l0y5l",
+        "text": "i agree.  also, i get so pissed that restaurants have some menu items that i don't like and will never order.  yet, they won't take them off the fucking menu.  aaaaaaarrrrggghhh.",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The incongruity in this pairing lies in the mismatch between the text above and the text below. The text above is a statement that implies a lack of humor in the content being presented, while the text below is a personal rant about a different subject, which is not related to humor. The humor in the text below is not related to the humor of the content being presented, which is the subject of the text above.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "be3i0h",
+        "text": "long boi",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text describes 'long boi' as someone very tall, used sarcastically for comedic effect. The image shows a person of average height, contrasting with the text's description. This incongruity and hyperbolic use of 'long boi' indicate sarcasm.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1dn382u",
+        "text": "big barrel of sand on new orleans street car tracks",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The phrase \"big barrel of sand on new orleans street car tracks\" is a straightforward description of the objects and their location. It does not contain any elements that would typically suggest sarcasm, such as irony or exaggeration. The text is factual and does not contain any contradictory or absurd elements that would indicate sarcasm.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "d4rx6h",
+        "text": "they look nothing alike. holy shit. how blind can a mf be",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it is exaggerating the difference in appearance between the two individuals, implying that the person making the comparison is being overly critical or blind to the obvious differences. The humor arises from the juxtaposition of the two images and the text, which is meant to be ironic and exaggerated. The person making the comparison is being sarcastically criticized for not being able to see the obvious differences between the two individuals. The humor is derived from the absurdity of the comparison and the exaggerated nature of the text.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1dgs59b",
+        "text": "that’s the joke.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The phrase \"that's the joke\" suggests a sarcastic statement about the boat not being unsinkable, despite the claim on the tarp. The incongruity between the claim and the need for a tarp implies the boat is not truly unsinkable.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1b3k2ze",
+        "text": "all i notice is the head with legs..... if i ever came across a head with legs i would either cry or kill ..  it is hard to say",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text uses exaggeration and dark humor to express surprise and confusion at the unusual sight in the painting, contrasting the expected solemnity of classical artwork with an absurd and darkly comedic reaction.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1cplsba",
+        "text": "this wasnt funny when i saw it on a fridge magnet 25 years ago",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text uses condescending and humorous language, such as 'While you still know Everything!', which implies that teenagers are overconfident and think they know it all, which is a common stereotype.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "sd2rf8",
+        "text": "yes but can we be sure?",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text \"Everyone who received the first smallpox vaccine in 1798 has died. Makes you think,\" is a sarcastic commentary on the idea of vaccination, suggesting that the person who received the first vaccine in 1798 has died, which is not true.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "ede47r",
+        "text": "i know reddit doesn’t like billie eilish, but she seems so much happier in the video and i’m happy for her.",
+        "llava-mm-label": "0",
+        "llava-mm-reasoning": "The text is genuinely expressing a sentiment about Billie Eilish's happiness, which is unrelated to the image content. The image pair is likely a random selection and does not intend to be humorous or ironic. The incongruity is simply a result of the image being unrelated to the text.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "xzol44",
+        "text": "perfectly censored",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The pair is sarcastic because it uses a digitally manipulated image to create a humorous scenario that comments on a serious environmental issue in a way that is not realistic but is meant to be amusing.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "i9dnyf",
+        "text": "i’d settle for clinically princessed. i could live with symptoms of whimsy and lust for princes with sharp jawlines.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it plays on the idea of wanting to be a princess, which is often associated with beauty and fairy-tale romance, but then humorously suggests that the person would be willing to accept the symptoms of clinical depression as part of the package. The humor arises from the contrast between the idealized concept of being a princess and the reality of living with a serious mental health condition.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1dpgpf8",
+        "text": "my son’s snail quadrupled in size.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text \"DEAD FISH TAKE NO\" is incongruous with the image of a snail, creating a humorous and sarcastic effect.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "tc8hyd",
+        "text": "where funny",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The commenter's statement is somewhat incongruous because it suggests that Reddit users are feeling superior for being on a platform that is not as popular as TikTok, which is a platform that is known for its different type of content and user engagement. The incongruity in the comment suggests that the commenter is trying to make a point that is somewhat contradictory or ironic, which is a common element in sarcastic comments.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "3ton2j",
+        "text": "i clicked on this expecting napoleon",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The juxtaposition of ancient Egyptian art with modern slang creates an incongruity, suggesting a sarcastic tone. The offensive term 'nigga' and the overall anachronistic use of historical reference further indicate sarcasm.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "1cswzqb",
+        "text": "i feel like i saw a picture of him 2 weeks ago with a full grey beard and he looked 15000 years old. he shaved and fully looks like an androgynous nyu grad student.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is sarcastic because it humorously contrasts the person's appearance with a previous image, suggesting that the individual has significantly aged or changed their appearance in a short period of time. The humor arises from the exaggeration of the change and the implication that the person has undergone a dramatic transformation, which is not typically associated with a commentator or moderator's role. The incongruity lies in the juxtaposition of the professional setting with the casual and youthful appearance of the person, which is a common trope in internet humor. The person's attire and the setting suggest a formal event, while the text implies a more casual or youthful appearance. This contrast is what makes the text sarcastic.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "eil96j",
+        "text": "try prying up an edge with a bottle opener. once the air gets in it's much easier.",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The text is intentionally absurd and nonsensical, which is a common characteristic of sarcastic humor. The image is used to create a contrast with the text, which is a common technique in satire and sarcastic humor to highlight the absurdity of the situation.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    },
+    {
+        "image_id": "24r0po",
+        "text": "the lyrics on the right are kanye's and the lyrics on the left are tupac's for sure.\n\nis op playing a trick on rap-hating reddit?",
+        "llava-mm-label": "1",
+        "llava-mm-reasoning": "The image and text pair juxtaposes lyrics from Kanye West's gospel-inspired \"Ultralight Beam\" and Tupac Shakur's gangsta rap song \"California Love,\" creating sarcasm through the unexpected combination and implied commentary on the evolution of rap music. The contrast between the two artists' styles and themes, such as referencing \"devil dances\" in Tupac's lyrics alongside Kanye's gospel themes, highlights the change in the genre and contributes to the sarcastic tone.",
+        "llava-text-label": "0",
+        "llava-text-reasoning": "Not Applicable",
+        "llava-image-label": "0",
+        "llava-image-reasoning": "Not Applicable"
+    }
+]
